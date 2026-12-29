@@ -1,0 +1,32 @@
+{
+  "name": "@notaven/verify",
+  "version": "1.0.0",
+  "description": "Standalone zero-dependency MIT-licensed offline Ed25519 & SHA-256 verifier for Notaven proof-of-record audit packets (notaven.com)",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://notaven.com/verify",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TurwinAI/notaven-verify.git"
+  },
+  "keywords": [
+    "notaven",
+    "proof-of-record",
+    "ed25519",
+    "sha256",
+    "iso-9001",
+    "audit-trail",
+    "offline-verifier",
+    "ai-verification"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "notaven-verify": "./bin/notaven-verify.mjs"
+  },
+  "scripts": {
+    "verify:sample": "node ./bin/notaven-verify.mjs ./samples/SOP-ADV-0014-v1.0-sample-packet.zip",
+    "test": "node --test ./test/verify.test.mjs"
+  }
+}
